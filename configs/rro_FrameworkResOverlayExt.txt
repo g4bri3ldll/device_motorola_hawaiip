@@ -1,0 +1,8 @@
+bool/config_automatic_brightness_available = (boolean) true 
+bool/config_enableWifiDisplay = (boolean) true 
+bool/config_fillMainBuiltInDisplayCutout = (boolean) false 
+bool/config_suspendWhenScreenOffDueToProximity = (boolean) true 
+integer/config_defaultPeakRefreshRate = (int) 0x0000003d or 61 
+integer/config_defaultRefreshRate = (int) 0x00000000 or 0 
+string/config_mainBuiltInDisplayCutout = (string8) "M 0,18 A 26,26 0 0 0 0,70 A 26,26 0 0 0 0,18 Z" 
+string/config_mainBuiltInDisplayCutoutRectApproximation = (string8) "M 0,0 h 26 v 76 h -52 v -76 Z" 

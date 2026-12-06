@@ -1,0 +1,46 @@
+array/config_autoBrightnessDisplayValuesNits = <bag> 3,10,20,50,70,85,110,130,150,180,180,180,180,210,210,210,220,225,350,400,400,400,400,
+array/config_autoBrightnessLevels = <bag> 1,2,5,10,29,50,90,100,150,200,300,400,500,800,1000,1300,1500,1800,2000,3000,4000,8000,
+array/config_availableColorModes = <bag> 0,2,
+array/config_defaultPinnerServiceFiles = <bag> "/system/framework/boot-mediatek-framework.vdex","/system/lib/libhidltransport.so","/system/lib64/libhidltransport.so","/system/framework/arm/boot-core-libart.oat","/system/framework/arm64/boot-core-libart.oat","/system/framework/arm64/boot-conscrypt.oat","/system/framework/boot-core-libart.vdex","/system/framework/boot-ext.vdex","/system/framework/boot.vdex","/system/framework/boot-framework.vdex",
+array/config_packagesExemptFromSuspension = <bag> "com.google.android.apps.wellbeing",
+array/config_screenBrightnessBacklight = <bag> 2,7,15,39,54,67,87,102,119,142,143,144,145,166,167,168,174,178,179,254,255,
+array/config_screenBrightnessNits = <bag> 3,10,20,50,70,85,110,130,150,180,181,182,183,210,211,212,220,225,226,350,400,
+array/config_tether_bluetooth_regexs = <bag> "bt-pan","bt-dun",
+array/config_tether_usb_regexs = <bag> "rndis\\d",
+array/config_tether_wifi_regexs = <bag> "ap\\d",
+bool/config_allow_ussd_over_ims = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_device_volte_available = t=0x12 d=0x00000000 (s=0x0008 r=0x00) (boolean) false 
+bool/config_device_vt_available = t=0x12 d=0x00000000 (s=0x0008 r=0x00) (boolean) false 
+bool/config_device_wfc_ims_available = t=0x12 d=0x00000000 (s=0x0008 r=0x00) (boolean) false 
+bool/config_enableMultiUserUI = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_hotswapCapable = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_intrusiveNotificationLed = t=0x12 d=0x00000000 (s=0x0008 r=0x00) (boolean) false 
+bool/config_setColorTransformAccelerated = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_showNavigationBar = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_switch_phone_on_voice_reg_state_change = t=0x12 d=0x00000000 (s=0x0008 r=0x00) (boolean) false 
+bool/config_unplugTurnsOnScreen = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_useDevInputEventForAudioJack = t=0x12 d=0xffffffff (s=0x0008 r=0x00) (boolean) true 
+bool/config_useRoundIcon = t=0x12 d=0x00000000 (s=0x0008 r=0x00) (boolean) false 
+integer/config_autoBrightnessBrighteningLightDebounce = t=0x10 d=0x000001f4 (s=0x0008 r=0x00) (int) 0x000001f4 or 500 
+integer/config_autoBrightnessDarkeningLightDebounce = t=0x10 d=0x000001f4 (s=0x0008 r=0x00) (int) 0x000001f4 or 500 
+integer/config_multiuserMaximumUsers = t=0x10 d=0x00000004 (s=0x0008 r=0x00) (int) 0x00000004 or 4 
+integer/config_safe_media_volume_index = t=0x10 d=0x00000009 (s=0x0008 r=0x00) (int) 0x00000009 or 9 
+integer/config_screenBrightnessDark = t=0x10 d=0x00000002 (s=0x0008 r=0x00) (int) 0x00000002 or 2 
+integer/config_screenBrightnessDim = t=0x10 d=0x00000002 (s=0x0008 r=0x00) (int) 0x00000002 or 2 
+integer/config_screenBrightnessSettingMinimum = t=0x10 d=0x00000002 (s=0x0008 r=0x00) (int) 0x00000002 or 2 
+string/config_defaultAppPredictionService = t=0x03 d=0x00000365 (s=0x0008 r=0x00) (string8) "com.motorola.launcher3/com.android.launcher3.appprediction.AppPredictionServiceImpl" 
+string/config_defaultListenerAccessPackages = t=0x03 d=0x00000367 (s=0x0008 r=0x00) (string8) "com.motorola.launcher3:com.google.android.projection.gearhead" 
+string/config_defaultModuleMetadataProvider = t=0x03 d=0x00000361 (s=0x0008 r=0x00) (string8) "com.google.android.modulemetadata" 
+string/config_icon_mask = t=0x03 d=0x0000030e (s=0x0008 r=0x00) (string8) "M50,0 C10,0 0,10 0,50 0,90 10,100 50,100 90,100 100,90 100,50 100,10 90,0 50,0 Z" 
+string/config_mms_user_agent = t=0x03 d=0x0000030c (s=0x0008 r=0x00) (string8) "Android-Mms/0.1" 
+string/config_mms_user_agent_profile_url = t=0x03 d=0x00000436 (s=0x0008 r=0x00) (string8) "http://www.google.com/oha/rdf/ua-profile-kila.xml" 
+string/config_qualified_networks_service_package = t=0x03 d=0x0000035e (s=0x0008 r=0x00) (string8) "com.android.phone" 
+string/config_rawContactsLocalAccountName = t=0x03 d=0x0000030f (s=0x0008 r=0x00) (string8) "Phone" 
+string/config_rawContactsLocalAccountType = t=0x03 d=0x0000030d (s=0x0008 r=0x00) (string8) "Local Phone Account" 
+string/config_recentsComponentName = t=0x03 d=0x00000366 (s=0x0008 r=0x00) (string8) "com.motorola.launcher3/com.android.quickstep.RecentsActivity" 
+string/config_secondaryHomePackage = t=0x03 d=0x00000364 (s=0x0008 r=0x00) (string8) "com.motorola.launcher3" 
+string/config_wallpaperCropperPackage = t=0x03 d=0x0000035f (s=0x0008 r=0x00) (string8) "com.android.wallpaperpicker" 
+string/config_wlan_data_service_class = t=0x03 d=0x00000363 (s=0x0008 r=0x00) (string8) "com.mediatek.internal.telephony.dataconnection.IwlanDataService" 
+string/config_wlan_data_service_package = t=0x03 d=0x0000035e (s=0x0008 r=0x00) (string8) "com.android.phone" 
+string/config_wlan_network_service_class = t=0x03 d=0x00000362 (s=0x0008 r=0x00) (string8) "com.mediatek.internal.telephony.IWlanNetworkService" 
+string/config_wlan_network_service_package = t=0x03 d=0x0000035e (s=0x0008 r=0x00) (string8) "com.android.phone" 

@@ -1,0 +1,55 @@
+===== vbmeta
+Public key (sha1):        0129385af54dd213c191416df1d055709bd128d6
+Algorithm:                SHA256_RSA2048
+Rollback Index:           0
+Flags:                    0
+Rollback Index Location:  0
+    Chain Partition descriptor:
+      Partition Name:          vbmeta_system
+      Rollback Index Location: 2
+      Public key (sha1):       2e805c5ff7e0f453e637e55dd7614d9b571e00d9
+      Flags:                   0
+    Chain Partition descriptor:
+      Partition Name:          vbmeta_vendor
+      Rollback Index Location: 4
+      Public key (sha1):       9577bc6c0772975ecce93c4d8a178662c728dadf
+      Flags:                   0
+    Chain Partition descriptor:
+      Partition Name:          boot
+      Rollback Index Location: 3
+      Public key (sha1):       9d808b0995768d0677fccb1efcddb7cf9e153d99
+      Flags:                   0
+    Prop: com.android.build.dtbo.fingerprint -> 'motorola/hawaiip_g/hawaiip:12/STAS32.79-77-28-63-9/77-28-63-9
+      Hash Algorithm:        sha256
+      Partition Name:        dtbo
+      Flags:                 0
+===== vbmeta_system
+Public key (sha1):        2e805c5ff7e0f453e637e55dd7614d9b571e00d9
+Algorithm:                SHA256_RSA2048
+Rollback Index:           0
+Flags:                    0
+Rollback Index Location:  0
+    Prop: com.android.build.product.fingerprint -> 'motorola/hawaiip_g/hawaiip:12/STAS32.79-77-28-63-9/77-28-6
+    Prop: com.android.build.product.os_version -> '12'
+    Prop: com.android.build.product.security_patch -> '2025-03-05'
+    Prop: com.android.build.system.fingerprint -> 'motorola/hawaiip_g/hawaiip:12/STAS32.79-77-28-63-9/77-28-63
+    Prop: com.android.build.system.os_version -> '12'
+    Prop: com.android.build.system.security_patch -> '2025-03-05'
+      Hash Algorithm:        sha256
+      Partition Name:        product
+      Flags:                 0
+      Hash Algorithm:        sha256
+      Partition Name:        system
+      Flags:                 0
+===== vbmeta_vendor
+Public key (sha1):        9577bc6c0772975ecce93c4d8a178662c728dadf
+Algorithm:                SHA256_RSA2048
+Rollback Index:           0
+Flags:                    0
+Rollback Index Location:  0
+    Prop: com.android.build.vendor.fingerprint -> 'motorola/hawaiip_g/hawaiip:12/STAS32.79-77-28-63-9/77-28-63
+    Prop: com.android.build.vendor.os_version -> '12'
+    Prop: com.android.build.vendor.security_patch -> '2025-03-05'
+      Hash Algorithm:        sha256
+      Partition Name:        vendor
+      Flags:                 0

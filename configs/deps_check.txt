@@ -1,0 +1,2 @@
+bibliotecas resolvidas: 432
+bibliotecas ausentes: 0

@@ -1,0 +1,13 @@
+abs-vendor ok vendor/app/SensorHub/lib/arm64/libem_sensor_jni.so -> /vendor/lib64/libem_sensor_jni.so
+relativo ok vendor/lib64/hw/gatekeeper.default.so -> libSoftGatekeeper.so
+relativo ok vendor/lib64/hw/gatekeeper.trustonic.so -> libMcGatekeeper.so
+relativo ok vendor/lib64/hw/kmsetkey.default.so -> kmsetkey.trustonic.so
+relativo ok vendor/lib64/libdpframework.so -> mt6765/libdpframework.so
+relativo ok vendor/lib64/libmtk_drvb.so -> mt6765/libmtk_drvb.so
+relativo ok vendor/lib64/libpq_prot.so -> mt6765/libpq_prot.so
+relativo ok vendor/lib/hw/gatekeeper.default.so -> libSoftGatekeeper.so
+relativo ok vendor/lib/hw/gatekeeper.trustonic.so -> libMcGatekeeper.so
+relativo ok vendor/lib/hw/kmsetkey.default.so -> kmsetkey.trustonic.so
+relativo ok vendor/lib/libdpframework.so -> mt6765/libdpframework.so
+relativo ok vendor/lib/libmtk_drvb.so -> mt6765/libmtk_drvb.so
+relativo ok vendor/lib/libpq_prot.so -> mt6765/libpq_prot.so

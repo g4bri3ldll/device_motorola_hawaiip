@@ -1,0 +1,10 @@
+vendor/lib/hw/audio.primary.default.so
+vendor/lib/hw/local_time.default.so
+vendor/lib/hw/power.default.so
+vendor/lib/hw/vibrator.default.so
+vendor/lib/soundfx/libaudiopreprocessing.so
+vendor/lib64/hw/audio.primary.default.so
+vendor/lib64/hw/local_time.default.so
+vendor/lib64/hw/power.default.so
+vendor/lib64/hw/vibrator.default.so
+vendor/lib64/soundfx/libaudiopreprocessing.so

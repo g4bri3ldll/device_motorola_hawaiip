@@ -1,0 +1,3 @@
+configs/ref_gerados/
+*.log
+__pycache__/

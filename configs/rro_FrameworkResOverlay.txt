@@ -1,0 +1,11 @@
+array/config_biometric_sensors = <bag> "0:2:15",
+bool/config_dozeAfterScreenOffByDefault = (boolean) true 
+bool/config_powerDecoupleAutoSuspendModeFromDisplay = (boolean) true 
+bool/config_powerDecoupleInteractiveModeFromDisplay = (boolean) true 
+bool/config_showNavigationBar = (boolean) true 
+bool/config_supportsCamToggle = (boolean) true 
+bool/config_supportsMicToggle = (boolean) true 
+integer/config_num_physical_slots = (int) 0x00000002 or 2 
+integer/config_screenBrightnessDoze = (int) 0x0000000f or 15 
+integer/config_shortPressOnPowerBehavior = (int) 0x00000001 or 1 
+string/config_dozeComponent = (string8) "com.android.systemui/.doze.DozeService" 
