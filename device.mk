@@ -19,7 +19,7 @@ AB_OTA_POSTINSTALL_CONFIG += \
 PRODUCT_PACKAGES += update_engine update_engine_sideload update_verifier
 PRODUCT_PACKAGES_DEBUG += update_engine_client
 
-# PENDENTE: PRODUCT_PACKAGES dos HALs, PRODUCT_COPY_FILES dos .rc, overlays, vendor makefile
+# HALs, .rc, vintf e props vem no vendor.img stock (BOARD_PREBUILT_VENDORIMAGE)
 # vendor.img pronto: $(call inherit-product, $(LOCAL_PATH)/rootdir.mk)
 # vendor.img pronto: $(call inherit-product, $(LOCAL_PATH)/vintf.mk)
 # vendor.img pronto: $(call inherit-product-if-exists, vendor/motorola/hawaiip/hawaiip-vendor.mk)
